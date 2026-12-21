@@ -24,7 +24,7 @@ const COURSES = {
     ],
     dates: [
       // { label: 'Coming Soon', duration: '23 days', spots: '', low: true  },
-       { label: 'March 8 – March 31', duration: '23 days',  spots: '12 places left', low: false },
+       { label: 'March 8 – March 31', duration: '23 days',  spots: '12 places left', low: false, year: 2027  },
       // { label: 'February 10 – 18', duration: '9 days',  spots: '8 places left', low: false },
       // { label: 'March 2 – 10',  duration: '9 days',  spots: '3 places left', low: true  }
     ]
